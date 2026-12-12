@@ -15,7 +15,7 @@ I design, build and run production data platforms at TB scale, and extend them w
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[EnvDoctor](https://github.com/moshekhorshidi/jimi)** | Sandboxed linter for environment variables and config contracts. Mac app, CLI, Homebrew | TypeScript · Docker · Swift |
+| **[EnvDoctor]** | Sandboxed linter for environment variables and config contracts. Mac app, CLI, Homebrew | TypeScript · Docker · Swift |
 | **AirEye** | Detects every Airflow task failure and posts an AI root-cause summary to Slack | Python · Airflow · LLMs |
 | **Streaming Lakehouse on AWS** | Real-time events from Kafka to Spark to Iceberg, queried with Trino/Athena | Kafka · Spark · EKS · Iceberg |
 | **AlertDataQ** | Self-service SQL alerts delivered to Slack, email or WhatsApp, scheduled through Airflow | Python · Airflow · MySQL |
