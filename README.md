@@ -37,7 +37,7 @@ I enjoy experimenting with new architectures, building developer tools, explorin
 | **Streaming Lakehouse on AWS** | Exploring scalable, real-time, open lakehouse architectures. | Kafka · Spark · EKS · Iceberg |
 | **AlertDataQ** | Empowering users to monitor their own data through self-service SQL alerts. | Python · Airflow · MySQL |
 | **Celestial State** | Exploring identity, governance, and accountability for autonomous infrastructure agents. | Python · AWS |
-| **QDash** | Turning a Pandas DataFrame into an interactive Streamlit dashboard in a few lines of Python. Installable with pip. | Python · Streamlit · Pandas · Plotly |
+| **QDash** | A Python library for turning a Pandas DataFrame into an interactive Streamlit dashboard in a few lines of code. Installable with pip. | Python · Streamlit · Pandas · Plotly |
 
 ### 🛠️ Technologies I work with
 
