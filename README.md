@@ -33,7 +33,7 @@ I enjoy experimenting with new architectures, building developer tools, explorin
 | Project | Description | Stack |
 |---|---|---|
 | **[Harnexit](https://github.com/moshekhorshidi/Harnexit)** | Discover, manage and repair AI coding-agent configurations with staged copies and per-file approval. [Documentation](https://moshekhorshidi.github.io/Harnexit/) | Swift · SwiftUI · CLI |
-| **EnvDoctor** | Making environment configuration safer, more predictable, and easier to validate. Available as a Mac app and CLI. | TypeScript · Docker · Swift |
+| **[EnvDoctor](https://github.com/moshekhorshidi/envdoctor)** | Making environment configuration safer, more predictable, and easier to validate. Available as a Mac app and CLI. | TypeScript · Docker · Swift |
 | **AirEye** | Bringing intelligent observability and automated root-cause analysis to Airflow. | Python · Airflow · AI |
 | **Streaming Lakehouse on AWS** | Exploring scalable, real-time, open lakehouse architectures. | Kafka · Spark · EKS · Iceberg |
 | **AlertDataQ** | Empowering users to monitor their own data through self-service SQL alerts. | Python · Airflow · MySQL |
